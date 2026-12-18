@@ -1,0 +1,403 @@
+{
+  "synthetic": true,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "configs": {
+    "generalist_no_memory": {
+      "success_rate": {
+        "mean": 0.9324,
+        "ci95_halfwidth": 0.0039
+      },
+      "repeated_mistake_rate": {
+        "mean": 0.9665,
+        "ci95_halfwidth": 0.008
+      },
+      "tasks_per_intervention": {
+        "mean": 15.0226,
+        "ci95_halfwidth": 0.8409
+      },
+      "interventions_per_1000_tasks": {
+        "mean": 67.625,
+        "ci95_halfwidth": 3.8657
+      },
+      "cost_per_completed_task": {
+        "mean": 1898.1745,
+        "ci95_halfwidth": 16.1738
+      },
+      "success_first5_rounds": {
+        "mean": 0.9277,
+        "ci95_halfwidth": 0.0119
+      },
+      "success_last5_rounds": {
+        "mean": 0.936,
+        "ci95_halfwidth": 0.0065
+      },
+      "repeat_last5_rounds": {
+        "mean": 0.96,
+        "ci95_halfwidth": 0.036
+      }
+    },
+    "specialists_no_postmortem": {
+      "success_rate": {
+        "mean": 0.9789,
+        "ci95_halfwidth": 0.0014
+      },
+      "repeated_mistake_rate": {
+        "mean": 0.9396,
+        "ci95_halfwidth": 0.0199
+      },
+      "tasks_per_intervention": {
+        "mean": 48.3688,
+        "ci95_halfwidth": 3.2123
+      },
+      "interventions_per_1000_tasks": {
+        "mean": 21.125,
+        "ci95_halfwidth": 1.3883
+      },
+      "cost_per_completed_task": {
+        "mean": 1047.943,
+        "ci95_halfwidth": 5.8162
+      },
+      "success_first5_rounds": {
+        "mean": 0.976,
+        "ci95_halfwidth": 0.005
+      },
+      "success_last5_rounds": {
+        "mean": 0.977,
+        "ci95_halfwidth": 0.004
+      },
+      "repeat_last5_rounds": {
+        "mean": 0.6,
+        "ci95_halfwidth": 0.0943
+      }
+    },
+    "specialists_private_lessons": {
+      "success_rate": {
+        "mean": 0.9969,
+        "ci95_halfwidth": 0.0006
+      },
+      "repeated_mistake_rate": {
+        "mean": 0.5,
+        "ci95_halfwidth": 0.0946
+      },
+      "tasks_per_intervention": {
+        "mean": 396.0,
+        "ci95_halfwidth": 75.0048
+      },
+      "interventions_per_1000_tasks": {
+        "mean": 3.0833,
+        "ci95_halfwidth": 0.6169
+      },
+      "cost_per_completed_task": {
+        "mean": 1094.8298,
+        "ci95_halfwidth": 2.8145
+      },
+      "success_first5_rounds": {
+        "mean": 0.9882,
+        "ci95_halfwidth": 0.003
+      },
+      "success_last5_rounds": {
+        "mean": 0.999,
+        "ci95_halfwidth": 0.0009
+      },
+      "repeat_last5_rounds": {
+        "mean": 0.04,
+        "ci95_halfwidth": 0.036
+      }
+    },
+    "specialists_shared_memory": {
+      "success_rate": {
+        "mean": 0.9979,
+        "ci95_halfwidth": 0.0006
+      },
+      "repeated_mistake_rate": {
+        "mean": 0.3433,
+        "ci95_halfwidth": 0.1513
+      },
+      "tasks_per_intervention": {
+        "mean": 642.0,
+        "ci95_halfwidth": 172.2337
+      },
+      "interventions_per_1000_tasks": {
+        "mean": 2.0833,
+        "ci95_halfwidth": 0.6214
+      },
+      "cost_per_completed_task": {
+        "mean": 1094.3229,
+        "ci95_halfwidth": 2.7978
+      },
+      "success_first5_rounds": {
+        "mean": 0.993,
+        "ci95_halfwidth": 0.0029
+      },
+      "success_last5_rounds": {
+        "mean": 0.999,
+        "ci95_halfwidth": 0.0009
+      },
+      "repeat_last5_rounds": {
+        "mean": 0.04,
+        "ci95_halfwidth": 0.036
+      }
+    },
+    "specialists_write_only_memory": {
+      "success_rate": {
+        "mean": 0.9789,
+        "ci95_halfwidth": 0.0014
+      },
+      "repeated_mistake_rate": {
+        "mean": 0.9396,
+        "ci95_halfwidth": 0.0199
+      },
+      "tasks_per_intervention": {
+        "mean": 48.3688,
+        "ci95_halfwidth": 3.2123
+      },
+      "interventions_per_1000_tasks": {
+        "mean": 21.125,
+        "ci95_halfwidth": 1.3883
+      },
+      "cost_per_completed_task": {
+        "mean": 1089.062,
+        "ci95_halfwidth": 5.8604
+      },
+      "success_first5_rounds": {
+        "mean": 0.976,
+        "ci95_halfwidth": 0.005
+      },
+      "success_last5_rounds": {
+        "mean": 0.977,
+        "ci95_halfwidth": 0.004
+      },
+      "repeat_last5_rounds": {
+        "mean": 0.6,
+        "ci95_halfwidth": 0.0943
+      }
+    },
+    "generalist_shared_memory": {
+      "success_rate": {
+        "mean": 0.9933,
+        "ci95_halfwidth": 0.0007
+      },
+      "repeated_mistake_rate": {
+        "mean": 0.6047,
+        "ci95_halfwidth": 0.0838
+      },
+      "tasks_per_intervention": {
+        "mean": 158.1234,
+        "ci95_halfwidth": 19.8914
+      },
+      "interventions_per_1000_tasks": {
+        "mean": 6.7083,
+        "ci95_halfwidth": 0.6541
+      },
+      "cost_per_completed_task": {
+        "mean": 1667.3195,
+        "ci95_halfwidth": 5.1399
+      },
+      "success_first5_rounds": {
+        "mean": 0.9825,
+        "ci95_halfwidth": 0.0034
+      },
+      "success_last5_rounds": {
+        "mean": 0.9967,
+        "ci95_halfwidth": 0.0018
+      },
+      "repeat_last5_rounds": {
+        "mean": 0.12,
+        "ci95_halfwidth": 0.0661
+      }
+    }
+  },
+  "retrieval_budget_sensitivity": {
+    "0": {
+      "success_rate": {
+        "mean": 0.9789,
+        "ci95_halfwidth": 0.0014
+      },
+      "repeated_mistake_rate": {
+        "mean": 0.9396,
+        "ci95_halfwidth": 0.0199
+      },
+      "tasks_per_intervention": {
+        "mean": 48.3688,
+        "ci95_halfwidth": 3.2123
+      },
+      "interventions_per_1000_tasks": {
+        "mean": 21.125,
+        "ci95_halfwidth": 1.3883
+      },
+      "cost_per_completed_task": {
+        "mean": 1089.062,
+        "ci95_halfwidth": 5.8604
+      },
+      "success_first5_rounds": {
+        "mean": 0.976,
+        "ci95_halfwidth": 0.005
+      },
+      "success_last5_rounds": {
+        "mean": 0.977,
+        "ci95_halfwidth": 0.004
+      },
+      "repeat_last5_rounds": {
+        "mean": 0.6,
+        "ci95_halfwidth": 0.0943
+      }
+    },
+    "1": {
+      "success_rate": {
+        "mean": 0.9858,
+        "ci95_halfwidth": 0.0014
+      },
+      "repeated_mistake_rate": {
+        "mean": 0.9144,
+        "ci95_halfwidth": 0.0277
+      },
+      "tasks_per_intervention": {
+        "mean": 76.7718,
+        "ci95_halfwidth": 13.7948
+      },
+      "interventions_per_1000_tasks": {
+        "mean": 14.1667,
+        "ci95_halfwidth": 1.4367
+      },
+      "cost_per_completed_task": {
+        "mean": 1090.8582,
+        "ci95_halfwidth": 4.7172
+      },
+      "success_first5_rounds": {
+        "mean": 0.9848,
+        "ci95_halfwidth": 0.0043
+      },
+      "success_last5_rounds": {
+        "mean": 0.9832,
+        "ci95_halfwidth": 0.0044
+      },
+      "repeat_last5_rounds": {
+        "mean": 0.47,
+        "ci95_halfwidth": 0.1036
+      }
+    },
+    "2": {
+      "success_rate": {
+        "mean": 0.9918,
+        "ci95_halfwidth": 0.0008
+      },
+      "repeated_mistake_rate": {
+        "mean": 0.8427,
+        "ci95_halfwidth": 0.0521
+      },
+      "tasks_per_intervention": {
+        "mean": 128.8823,
+        "ci95_halfwidth": 16.3432
+      },
+      "interventions_per_1000_tasks": {
+        "mean": 8.25,
+        "ci95_halfwidth": 0.8201
+      },
+      "cost_per_completed_task": {
+        "mean": 1092.8532,
+        "ci95_halfwidth": 3.5903
+      },
+      "success_first5_rounds": {
+        "mean": 0.9892,
+        "ci95_halfwidth": 0.003
+      },
+      "success_last5_rounds": {
+        "mean": 0.9922,
+        "ci95_halfwidth": 0.0031
+      },
+      "repeat_last5_rounds": {
+        "mean": 0.24,
+        "ci95_halfwidth": 0.0881
+      }
+    },
+    "3": {
+      "success_rate": {
+        "mean": 0.9979,
+        "ci95_halfwidth": 0.0006
+      },
+      "repeated_mistake_rate": {
+        "mean": 0.3433,
+        "ci95_halfwidth": 0.1513
+      },
+      "tasks_per_intervention": {
+        "mean": 642.0,
+        "ci95_halfwidth": 172.2337
+      },
+      "interventions_per_1000_tasks": {
+        "mean": 2.0833,
+        "ci95_halfwidth": 0.6214
+      },
+      "cost_per_completed_task": {
+        "mean": 1094.3229,
+        "ci95_halfwidth": 2.7978
+      },
+      "success_first5_rounds": {
+        "mean": 0.993,
+        "ci95_halfwidth": 0.0029
+      },
+      "success_last5_rounds": {
+        "mean": 0.999,
+        "ci95_halfwidth": 0.0009
+      },
+      "repeat_last5_rounds": {
+        "mean": 0.04,
+        "ci95_halfwidth": 0.036
+      }
+    },
+    "5": {
+      "success_rate": {
+        "mean": 0.9979,
+        "ci95_halfwidth": 0.0006
+      },
+      "repeated_mistake_rate": {
+        "mean": 0.3433,
+        "ci95_halfwidth": 0.1513
+      },
+      "tasks_per_intervention": {
+        "mean": 642.0,
+        "ci95_halfwidth": 172.2337
+      },
+      "interventions_per_1000_tasks": {
+        "mean": 2.0833,
+        "ci95_halfwidth": 0.6214
+      },
+      "cost_per_completed_task": {
+        "mean": 1094.3229,
+        "ci95_halfwidth": 2.7978
+      },
+      "success_first5_rounds": {
+        "mean": 0.993,
+        "ci95_halfwidth": 0.0029
+      },
+      "success_last5_rounds": {
+        "mean": 0.999,
+        "ci95_halfwidth": 0.0009
+      },
+      "repeat_last5_rounds": {
+        "mean": 0.04,
+        "ci95_halfwidth": 0.036
+      }
+    }
+  }
+}
